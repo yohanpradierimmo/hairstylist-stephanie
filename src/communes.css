@@ -1,0 +1,28 @@
+.directory.service-area-layout{display:block}
+.directory #serviceMap{height:clamp(320px,46vh,520px);min-height:0;margin-bottom:28px}
+.directory .area-cities{min-height:0;padding:clamp(16px,4vw,48px)}
+.letters,.nearby{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:24px 0}
+.letters a{display:grid;place-items:center;min-width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--cream);font-weight:700;color:var(--berry)}
+.letters a:is(:hover,:focus-visible){color:white;background:var(--berry)}
+.city-row{scroll-margin-top:125px;display:grid;grid-template-columns:clamp(38px,7vw,92px) 1fr;border-top:1px solid var(--line);padding:16px 0}
+.city-row h4{font:600 2.4rem/1 var(--serif);margin:0;color:var(--berry)}
+.city-row ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:0 12px;list-style:none;padding:0;margin:0}
+.city-row a{display:block;padding:10px 0;line-height:1.55;font-size:1rem}
+.city-row a:after{content:" ↗";color:var(--berry);font-size:.8rem}
+.city-row a:is(:hover,:focus-visible),.town a:not(.button){color:#95324e;text-decoration:underline;text-underline-offset:4px}
+main.town{width:min(1140px,92%);margin:0 auto;padding:32px 0 64px;overflow-wrap:anywhere}
+.town .back{display:inline-block;margin-bottom:22px;font-size:.92rem}
+.panorama{position:relative;isolation:isolate;display:flex;align-items:end;min-height:clamp(320px,39vw,500px);border-radius:24px;overflow:hidden;padding:clamp(20px,4vw,54px);background:#49343b}
+.panorama img,.panorama:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.panorama:after{content:"";z-index:-1;background:linear-gradient(transparent 8%,rgba(28,14,19,.17) 35%,rgba(32,13,22,.86))}
+.panorama h1{font:600 clamp(2.15rem,6.6vw,5.6rem)/1.05 var(--serif);color:white;margin:0;text-wrap:balance;letter-spacing:-.025em}
+.panorama p{font:700 .74rem/1.6 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#fff4db;margin:0 0 12px}
+.town-body{display:grid;grid-template-columns:1.65fr 1fr;align-items:start;gap:clamp(24px,6vw,82px);margin:40px 0}
+.town-body h2{font:600 clamp(1.8rem,3vw,2.4rem)/1.1 var(--serif);margin:26px 0 10px}
+.town-body p{line-height:1.8;margin:0 0 16px}
+.town-body .intro{font:500 clamp(1.45rem,2.3vw,1.9rem)/1.35 var(--serif)}
+.town-body aside{padding:clamp(20px,3vw,36px);background:var(--cream);border:1px solid var(--line);border-radius:22px}
+.town-body .button{margin-bottom:20px}
+.nearby{border-block:1px solid var(--line);padding:20px 0;gap:16px 26px}
+.credits{font-size:.83rem;line-height:2;color:var(--muted)}
+@media(max-width:760px){.town-body{display:block;margin:24px 0}.town-body aside{margin-top:24px}.city-row ul{grid-template-columns:1fr}.city-row a{font-size:.94rem}.panorama h1{font-size:clamp(2rem,9vw,3.8rem)}}
