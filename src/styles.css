@@ -5166,7 +5166,12 @@ main .page-hero-copy::after {
 
 @media (min-width: 761px) {
   .home-page .scroll-cue {
-    display: none;
+    position: relative;
+    left: auto;
+    bottom: auto;
+    justify-self: center;
+    margin-top: 0;
+    transform: none;
   }
 }
 
