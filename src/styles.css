@@ -6283,6 +6283,8 @@ body {
   .home-page .entry-content {
     order: 0;
     justify-items: center;
+    justify-self: center;
+    align-self: center;
     width: min(100%, 340px);
     min-height: 0;
     margin-inline: auto;
@@ -6292,14 +6294,17 @@ body {
 
   .home-page .entry-content h1 {
     max-width: 100%;
+    width: 100%;
     margin-bottom: 2px;
     color: var(--cream);
     font-size: clamp(2.4rem, 9.5vw, 3.4rem);
     line-height: 1;
+    text-align: center;
     text-shadow: 0 14px 46px rgba(0, 0, 0, 0.34);
   }
 
   .home-page .entry-content p.home-slogan {
+    justify-self: center;
     width: fit-content;
     max-width: 100%;
     margin-bottom: 5px;
@@ -6318,6 +6323,7 @@ body {
   }
 
   .home-page .entry-content p:not(.kicker):not(.home-slogan) {
+    justify-self: center;
     max-width: 320px;
     margin-bottom: 3px;
     color: rgba(255, 253, 249, 0.9);
@@ -6327,6 +6333,8 @@ body {
 
   .home-page .entry-content .hero-actions {
     justify-content: center;
+    justify-self: center;
+    align-items: center;
     width: 100%;
     gap: 6px;
     margin-top: 4px;
@@ -6337,5 +6345,43 @@ body {
     min-height: 38px;
     padding-inline: 10px;
     font-size: 0.7rem;
+  }
+
+  .main-nav {
+    z-index: 40;
+    max-height: calc(100svh - 92px);
+    overflow-y: auto;
+    background: #fffaf7;
+    backdrop-filter: none;
+  }
+
+  .main-nav a,
+  .main-nav a[href*="rdv.html"] {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 12px 14px;
+    border: 0;
+    border-radius: 10px;
+    color: #6f5c61;
+    background: transparent;
+    box-shadow: none;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.055em;
+    line-height: 1.25;
+    text-align: left;
+    text-transform: uppercase;
+    transform: none;
+  }
+
+  .main-nav a.active {
+    color: #6f5c61;
+  }
+
+  .main-nav a[href*="rdv.html"]:hover {
+    color: #6f5c61;
+    background: rgba(185, 60, 95, 0.07);
+    transform: none;
   }
 }
