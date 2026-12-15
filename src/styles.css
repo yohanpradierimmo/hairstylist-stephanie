@@ -6299,7 +6299,7 @@ body {
     margin-bottom: 16px;
     padding: 6px 12px 10px;
     color: var(--blush-100);
-    font-size: clamp(1.5rem, 8vw, 2.35rem);
+    font-size: clamp(1.35rem, 7vw, 2rem);
     line-height: 1;
     text-shadow: 0 12px 34px rgba(185, 60, 95, 0.32);
   }
