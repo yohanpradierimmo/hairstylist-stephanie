@@ -5223,9 +5223,9 @@ main .contact-section.contact-section--final .button[href*="instagram.com"] {
 
 main .contact-section.contact-section--final .button[href*="wa.me"] {
   color: #fff;
-  border-color: #168d50;
-  background: #168d50;
-  box-shadow: 0 10px 24px rgba(22, 141, 80, 0.18);
+  border-color: #1ea952;
+  background: linear-gradient(135deg, #2ed573, #1ea952);
+  box-shadow: 0 10px 24px rgba(30, 169, 82, 0.22);
 }
 
 main .contact-section.contact-section--final .button[href^="tel:"]::before,
