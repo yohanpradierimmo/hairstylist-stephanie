@@ -24,7 +24,7 @@
     <meta name="twitter:image" content="https://hairstylist-stephanie.com/assets/brand/social-share-facebook.jpg">
     <meta name="twitter:image:alt" content="Stéphanie Hairstylist, coiffeuse à domicile">
     <link rel="icon" href="/assets/brand/logo-2026.jpg">
-    <link rel="stylesheet" href="/src/styles.css?v=20261215-v2-mobile-hero-buttons-bottom-2">
+    <link rel="stylesheet" href="/src/styles.css?v=20261215-home-desktop-v2-reference-1">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -80,7 +80,7 @@
     <script defer src="/stephanie-analytics/consent.js?v=20261029-4"></script>
     <script defer src="/stephanie-analytics/tracker.js?v=20261029-4"></script>
   </head>
-  <body>
+  <body class="homepage-v2">
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="Accueil Stéphanie Hairstylist">
         <img src="/assets/brand/logo-2026.jpg" alt="Logo Stéphanie Hairstylist">
@@ -95,6 +95,7 @@
         <a href="/mariage.html">Mariage</a>
         <a href="/realisations.html">Réalisations</a>
         <a href="/secteurs.html">Secteurs</a>
+        <a href="/a-propos.html">À propos</a>
         <a href="/horaires.html">Horaires</a>
         <a href="/avis.html">Avis</a>
         <a href="/faq.html">FAQ</a>
@@ -115,10 +116,11 @@
         <div class="entry-content">
           <h1>Stéphanie Hairstylist</h1>
           <p class="home-slogan">La beauté commence chez vous <span aria-hidden="true">♡</span></p>
-          <p>Une coiffure à domicile élégante, lumineuse et personnalisée autour de Veauche, pensée comme une parenthèse beauté chez vous.</p>
+          <p class="entry-description-mobile">Une coiffure à domicile élégante, lumineuse et personnalisée autour de Veauche, pensée comme une parenthèse beauté chez vous.</p>
+          <p class="entry-description-desktop">Une coiffure élégante, lumineuse et personnalisée, directement chez vous.</p>
           <div class="hero-actions">
-            <a class="button primary" href="/rdv.html#reservation-form">Prendre rendez-vous</a>
-            <a class="button secondary" href="/realisations.html">Découvrir les créations</a>
+            <a class="button primary" href="/rdv.html#reservation-form"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"></rect><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17"></path></svg>Prendre rendez-vous</a>
+            <a class="button secondary" href="/realisations.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3.5" width="18" height="17" rx="2"></rect><circle cx="8.5" cy="9" r="1.5"></circle><path d="m4 18 5-5 3.5 3 3-4 4.5 5"></path></svg>Découvrir les créations</a>
           </div>
         </div>
       </section>
@@ -144,9 +146,27 @@
       </section>
 
       <section class="home-proof" aria-label="Les engagements de Stéphanie">
-        <span><strong>Depuis 2014</strong><small>à votre écoute</small></span>
-        <span><strong>Diagnostic personnalisé</strong><small>une prestation pensée pour vous</small></span>
-        <span><strong>À domicile</strong><small>dans la Plaine du Forez</small></span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"></rect><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17"></path></svg><strong>Depuis 2014</strong><small>à votre écoute</small></span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 21 5-5m3-3 6-6m-2-4 4 4M4 3l17 17M3 7l4-4m10 18 4-4"></path></svg><strong>Diagnostic personnalisé</strong><small>une prestation pensée pour vous</small></span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M9 21v-7h6v7"></path></svg><strong>À domicile</strong><small>dans la Plaine du Forez</small></span>
+      </section>
+
+      <section class="home-desktop-showcase" aria-label="Créations et avis clients">
+        <div class="home-desktop-creations">
+          <div class="home-desktop-heading"><h2>Mes créations</h2><span></span></div>
+          <div class="home-desktop-photos">
+            <figure><img src="/assets/gallery/102-chignon-tresse-basse.jpg" alt="Chignon tressé réalisé par Stéphanie" loading="lazy" decoding="async"></figure>
+            <figure><img src="/assets/gallery/70-attache-tressee-wavy.jpg" alt="Attache tressée sur cheveux wavy" loading="lazy" decoding="async"></figure>
+            <figure><img src="/assets/gallery/50-balayage-blond-wavy.jpg" alt="Balayage blond wavy réalisé à domicile" loading="lazy" decoding="async"></figure>
+          </div>
+          <a class="home-desktop-all" href="/realisations.html">Voir toutes les réalisations <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="home-desktop-reviews">
+          <div class="home-desktop-heading"><h2>Avis clients <span aria-hidden="true">♡</span></h2><span></span></div>
+          <blockquote>« Stéphanie est super, à l’écoute elle sait vous rendre belle. Elle connaît son boulot sur le bout des doigts et je la recommande à 100%. »</blockquote>
+          <div class="home-desktop-review-credit"><span aria-label="5 étoiles">★★★★★</span><strong>Leslie Berthomieu</strong></div>
+          <a class="home-desktop-review-link" href="/avis.html" aria-label="Lire les avis clients">Lire les avis clients</a>
+        </div>
       </section>
 
       <section class="home-editorial" id="accueil" aria-labelledby="home-editorial-title">
