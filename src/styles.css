@@ -5651,6 +5651,14 @@ body.lightbox-open {
     border-top-color: rgba(185, 151, 109, 0.28);
     background: linear-gradient(110deg, #f7e9e7, #fff8f1 62%, #f3e5e1);
   }
+
+  body:not(.homepage-v2) main.town {
+    padding-top: clamp(126px, 13vw, 150px);
+  }
+
+  body:not(.homepage-v2) main.legal-page {
+    padding-top: clamp(126px, 13vw, 150px);
+  }
 }
 
 @media (min-width: 761px) and (max-width: 1120px) {
@@ -5666,6 +5674,190 @@ body.lightbox-open {
     flex-wrap: wrap;
     gap: 4px 14px;
     width: 100%;
+  }
+}
+
+/* Bandeau commun de l'accueil repris sur toutes les pages intérieures desktop. */
+@media (min-width: 761px) {
+  body:not(.homepage-v2) .site-header {
+    position: relative;
+    z-index: 40;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+    min-height: 54px;
+    height: 54px;
+    padding: 0 clamp(24px, 3.6vw, 56px) 0 clamp(220px, 22vw, 300px);
+    border-bottom: 1px solid rgba(151, 110, 93, 0.18);
+    background: rgba(255, 249, 246, 0.96);
+    box-shadow: none;
+    backdrop-filter: blur(12px);
+  }
+
+  body:not(.homepage-v2) .brand {
+    position: absolute;
+    top: 8px;
+    left: clamp(28px, 4.7vw, 72px);
+    z-index: 5;
+    display: block;
+    width: clamp(112px, 13vw, 168px);
+    height: clamp(112px, 13vw, 168px);
+  }
+
+  body:not(.homepage-v2) .brand img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 1px solid rgba(182, 155, 123, 0.4);
+    border-radius: 0;
+    object-fit: cover;
+    box-shadow: 0 8px 26px rgba(89, 49, 61, 0.08);
+  }
+
+  body:not(.homepage-v2) .brand span,
+  body:not(.homepage-v2) .nav-toggle {
+    display: none;
+  }
+
+  body:not(.homepage-v2) .main-nav {
+    display: flex;
+    flex: 1 1 auto;
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+    gap: clamp(8px, 1.1vw, 15px);
+    width: 100%;
+    max-width: none;
+    color: #563b40;
+    font-family: var(--serif);
+    font-size: clamp(0.78rem, 0.95vw, 0.98rem);
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  body:not(.homepage-v2) .main-nav a {
+    position: relative;
+    flex: 0 0 auto;
+    padding: 8px 0;
+    white-space: nowrap;
+  }
+
+  body:not(.homepage-v2) .main-nav a[href$="index.html"],
+  body:not(.homepage-v2) .main-nav a[href="/"] { order: 1; }
+  body:not(.homepage-v2) .main-nav a[href*="prestations.html"] { order: 2; }
+  body:not(.homepage-v2) .main-nav a[href*="realisations.html"] { order: 3; }
+  body:not(.homepage-v2) .main-nav a[href*="secteurs.html"] { order: 4; }
+  body:not(.homepage-v2) .main-nav a.desktop-only-nav,
+  body:not(.homepage-v2) .main-nav a[href*="a-propos.html"] { order: 5; }
+  body:not(.homepage-v2) .main-nav a[href*="contact.html"] { order: 6; }
+  body:not(.homepage-v2) .main-nav a[href*="rdv.html"] { order: 7; }
+
+  body:not(.homepage-v2) .main-nav a.desktop-only-nav {
+    display: block;
+  }
+
+  body:not(.homepage-v2) .main-nav a[href*="mariage.html"],
+  body:not(.homepage-v2) .main-nav a[href*="horaires.html"],
+  body:not(.homepage-v2) .main-nav a[href*="avis.html"],
+  body:not(.homepage-v2) .main-nav a[href*="faq.html"] {
+    display: none;
+  }
+
+  body:not(.homepage-v2) .main-nav a:not(:first-child)::before {
+    position: absolute;
+    top: 50%;
+    left: calc(clamp(8px, 1.1vw, 15px) / -2);
+    height: 14px;
+    border-left: 1px solid rgba(121, 82, 77, 0.25);
+    content: "";
+    transform: translateY(-50%);
+  }
+
+  body:not(.homepage-v2) .main-nav a.active::after {
+    bottom: 1px;
+    height: 1px;
+    background: #b38755;
+  }
+
+  body:not(.homepage-v2) .main-nav a[href*="rdv.html"] {
+    padding: 8px 15px;
+    border: 1px solid rgba(156, 82, 104, 0.18);
+    border-radius: 999px;
+    color: #fffdf9;
+    background: linear-gradient(135deg, #bd8587, #87515c);
+    box-shadow: 0 5px 15px rgba(132, 72, 89, 0.12);
+    font-family: var(--serif);
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  body:not(.homepage-v2) .main-nav a[href*="rdv.html"]::before,
+  body:not(.homepage-v2) .main-nav a[href*="rdv.html"]::after {
+    display: none;
+  }
+
+  body:not(.homepage-v2) .page-hero {
+    padding-left: clamp(220px, 22vw, 300px);
+  }
+
+  body:not(.homepage-v2) .contact-redesign {
+    padding-left: clamp(220px, 22vw, 300px);
+  }
+
+  body:not(.homepage-v2) .wedding-hero-premium {
+    background:
+      linear-gradient(180deg, rgba(41, 40, 39, 0.22), rgba(41, 40, 39, 0.18)),
+      url("/assets/mariage/chateau-fond.jpg") center/cover no-repeat;
+  }
+
+  body:not(.homepage-v2) .wedding-hero {
+    padding-left: clamp(220px, 22vw, 300px);
+  }
+
+  body:not(.homepage-v2) .wedding-hero-premium::before {
+    background:
+      linear-gradient(90deg, rgba(36, 17, 20, 0.82), rgba(36, 17, 20, 0.38) 54%, rgba(36, 17, 20, 0.72)),
+      linear-gradient(180deg, rgba(24, 12, 15, 0.32), rgba(24, 12, 15, 0.18));
+  }
+}
+
+@media (min-width: 761px) and (max-width: 1120px) {
+  body:not(.homepage-v2) .site-header {
+    height: auto;
+    min-height: 54px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    padding-left: 160px;
+  }
+
+  body:not(.homepage-v2) .brand {
+    width: 112px;
+    height: 112px;
+  }
+
+  body:not(.homepage-v2) .main-nav {
+    flex-wrap: wrap;
+    gap: 2px 12px;
+  }
+
+  body:not(.homepage-v2) .page-hero {
+    padding-left: clamp(150px, 17vw, 220px);
+  }
+
+  body:not(.homepage-v2) .contact-redesign {
+    padding-left: clamp(150px, 17vw, 220px);
+  }
+
+  body:not(.homepage-v2) .wedding-hero {
+    padding-left: clamp(150px, 17vw, 220px);
+  }
+}
+
+@media (max-width: 760px) {
+  .main-nav a.desktop-only-nav {
+    display: none;
   }
 }
 
@@ -7123,5 +7315,11 @@ body {
     color: #6f5c61;
     background: rgba(185, 60, 95, 0.07);
     transform: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .main-nav a.desktop-only-nav {
+    display: none !important;
   }
 }
