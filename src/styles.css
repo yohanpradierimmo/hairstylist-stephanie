@@ -6259,7 +6259,7 @@ body {
     grid-template-columns: minmax(0, 1fr);
     place-items: center;
     min-height: clamp(500px, 72svh, 660px);
-    padding: 18px 16px 48px;
+    padding: 18px 16px 28px;
     gap: 0;
     color: var(--cream);
   }
@@ -6284,15 +6284,17 @@ body {
     order: 0;
     justify-items: center;
     justify-self: center;
-    align-self: center;
+    align-self: stretch;
     width: min(100%, 340px);
-    min-height: 0;
+    min-height: clamp(430px, calc(72svh - 46px), 614px);
     margin-inline: auto;
+    grid-template-rows: 1fr auto auto auto 1fr auto;
     gap: 0;
     text-align: center;
   }
 
   .home-page .entry-content h1 {
+    grid-row: 2;
     max-width: 100%;
     width: 100%;
     margin-bottom: 16px;
@@ -6304,6 +6306,7 @@ body {
   }
 
   .home-page .entry-content p.home-slogan {
+    grid-row: 3;
     justify-self: center;
     width: fit-content;
     max-width: 100%;
@@ -6323,6 +6326,7 @@ body {
   }
 
   .home-page .entry-content p:not(.kicker):not(.home-slogan) {
+    grid-row: 4;
     justify-self: center;
     max-width: 320px;
     margin-bottom: 14px;
@@ -6332,6 +6336,9 @@ body {
   }
 
   .home-page .entry-content .hero-actions {
+    grid-row: 6;
+    display: flex;
+    flex-direction: row;
     justify-content: center;
     justify-self: center;
     align-items: center;
@@ -6341,10 +6348,14 @@ body {
   }
 
   .home-page .entry-content .hero-actions .button {
-    width: min(100%, 190px);
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    max-width: 190px;
     min-height: 34px;
-    padding-inline: 8px;
-    font-size: 0.62rem;
+    padding-inline: 5px;
+    font-size: 0.58rem;
+    white-space: nowrap;
   }
 
   .main-nav {
