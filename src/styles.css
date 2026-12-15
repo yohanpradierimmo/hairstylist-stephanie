@@ -5393,6 +5393,282 @@ body.lightbox-open {
   }
 }
 
+/* Même signature visuelle sur les pages internes, uniquement sur ordinateur.
+   L'accueil conserve sa composition dédiée et tous les styles mobiles restent intacts. */
+@media (min-width: 761px) {
+  body:not(.homepage-v2) .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: clamp(14px, 2vw, 30px);
+    min-height: 72px;
+    padding: 8px clamp(24px, 4.2vw, 64px);
+    border-bottom: 1px solid rgba(151, 110, 93, 0.18);
+    background: rgba(255, 249, 246, 0.96);
+    box-shadow: 0 4px 18px rgba(89, 49, 61, 0.035);
+    backdrop-filter: blur(14px);
+  }
+
+  body:not(.homepage-v2) .brand {
+    flex: 0 0 auto;
+    gap: 11px;
+    color: #54383e;
+  }
+
+  body:not(.homepage-v2) .brand img {
+    width: 52px;
+    height: 52px;
+    border: 1px solid rgba(182, 155, 123, 0.28);
+    border-radius: 50%;
+    box-shadow: 0 4px 14px rgba(89, 49, 61, 0.08);
+  }
+
+  body:not(.homepage-v2) .brand span {
+    color: #54383e;
+    font-size: clamp(1.45rem, 2vw, 1.8rem);
+    white-space: nowrap;
+  }
+
+  body:not(.homepage-v2) .main-nav {
+    flex: 1 1 auto;
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+    gap: clamp(9px, 1.2vw, 17px);
+    max-width: none;
+    color: #63494b;
+    font-family: var(--serif);
+    font-size: clamp(0.78rem, 0.92vw, 0.98rem);
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  body:not(.homepage-v2) .main-nav a {
+    position: relative;
+    flex: 0 0 auto;
+    padding: 9px 0;
+    white-space: nowrap;
+  }
+
+  body:not(.homepage-v2) .main-nav a:not(:first-child)::before {
+    position: absolute;
+    top: 50%;
+    left: calc(clamp(9px, 1.2vw, 17px) / -2);
+    height: 14px;
+    border-left: 1px solid rgba(121, 82, 77, 0.25);
+    content: "";
+    transform: translateY(-50%);
+  }
+
+  body:not(.homepage-v2) .main-nav a.active {
+    color: #56363f;
+  }
+
+  body:not(.homepage-v2) .main-nav a.active::after {
+    bottom: 1px;
+    height: 1px;
+    background: #b38755;
+  }
+
+  body:not(.homepage-v2) .main-nav a[href*="rdv.html"] {
+    padding: 9px 14px;
+    border: 1px solid rgba(156, 82, 104, 0.18);
+    border-radius: 999px;
+    color: #fffaf7;
+    background: linear-gradient(135deg, #bd8587, #87515c);
+    box-shadow: 0 5px 15px rgba(132, 72, 89, 0.12);
+    font-family: var(--serif);
+    font-size: 0.77rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  body:not(.homepage-v2) .main-nav a[href*="rdv.html"]::before,
+  body:not(.homepage-v2) .main-nav a[href*="rdv.html"]::after {
+    display: none;
+  }
+
+  body:not(.homepage-v2) .page-hero,
+  body:not(.homepage-v2) .wedding-hero {
+    min-height: clamp(390px, 36vw, 500px);
+    padding: clamp(38px, 5vw, 66px) clamp(38px, 6vw, 88px);
+    border-bottom: 1px solid rgba(185, 151, 109, 0.24);
+    background:
+      radial-gradient(ellipse at 15% 50%, rgba(245, 220, 218, 0.7), transparent 48%),
+      linear-gradient(110deg, #fbf0ec 0%, #fff8f4 50%, #f7ede6 100%);
+  }
+
+  body:not(.homepage-v2) .page-hero-luxe::before {
+    right: -9vw;
+    bottom: -25vw;
+    border-color: rgba(179, 135, 85, 0.11);
+    background: radial-gradient(circle, rgba(242, 216, 154, 0.12), rgba(255, 201, 212, 0.1));
+  }
+
+  body:not(.homepage-v2) .page-hero-luxe .kicker,
+  body:not(.homepage-v2) .section-label {
+    color: #a97a43;
+  }
+
+  body:not(.homepage-v2) .page-hero-luxe h1,
+  body:not(.homepage-v2) .wedding-hero h1 {
+    color: #53363e;
+    line-height: 1.02;
+  }
+
+  body:not(.homepage-v2) .page-hero-luxe .script-name {
+    color: #9e6373;
+  }
+
+  body:not(.homepage-v2) .page-hero-copy p:not(.kicker) {
+    max-width: 58ch;
+    color: #725e62;
+    line-height: 1.65;
+  }
+
+  body:not(.homepage-v2) .page-hero-media {
+    min-height: clamp(300px, 28vw, 380px);
+    border: 0;
+    border-radius: 8px;
+    background: #f3e5e0;
+    box-shadow: 0 14px 35px rgba(89, 49, 61, 0.1);
+  }
+
+  body:not(.homepage-v2) .page-hero-media img {
+    min-height: clamp(300px, 28vw, 380px);
+  }
+
+  body:not(.homepage-v2) .page-hero-media.logo-panel {
+    border: 1px solid rgba(179, 135, 85, 0.2);
+    background: rgba(255, 249, 246, 0.72);
+    box-shadow: none;
+  }
+
+  body:not(.homepage-v2) .page-hero-luxe .hero-actions .button.primary,
+  body:not(.homepage-v2) .button.primary {
+    border-color: rgba(156, 82, 104, 0.22);
+    color: #fffaf7;
+    background: linear-gradient(135deg, #bd7d8c, #925367);
+    box-shadow: 0 8px 20px rgba(156, 82, 104, 0.15);
+  }
+
+  body:not(.homepage-v2) .page-hero-luxe .hero-actions .button.secondary,
+  body:not(.homepage-v2) .button.secondary {
+    border-color: rgba(179, 135, 85, 0.34);
+    color: #67484b;
+    background: rgba(255, 250, 247, 0.88);
+  }
+
+  body:not(.homepage-v2) main > .section,
+  body:not(.homepage-v2) main > .info-page,
+  body:not(.homepage-v2) main > .legal-page,
+  body:not(.homepage-v2) main > .contact-section {
+    background-color: transparent;
+  }
+
+  body:not(.homepage-v2) .section-heading h2,
+  body:not(.homepage-v2) .legal-page h1,
+  body:not(.homepage-v2) .legal-page h2,
+  body:not(.homepage-v2) .info-page h1,
+  body:not(.homepage-v2) .info-page h2 {
+    color: #53363e;
+    font-family: var(--serif);
+    font-weight: 500;
+  }
+
+  body:not(.homepage-v2) .section-heading p,
+  body:not(.homepage-v2) .info-card p,
+  body:not(.homepage-v2) .legal-content p {
+    color: #78666a;
+  }
+
+  body:not(.homepage-v2) .service-card,
+  body:not(.homepage-v2) .feature-strip article,
+  body:not(.homepage-v2) .appointment-steps article,
+  body:not(.homepage-v2) .page-link-card,
+  body:not(.homepage-v2) .editorial-card,
+  body:not(.homepage-v2) .image-card,
+  body:not(.homepage-v2) .contact-practical-grid article,
+  body:not(.homepage-v2) .reservation-form,
+  body:not(.homepage-v2) .legal-content section,
+  body:not(.homepage-v2) .info-card,
+  body:not(.homepage-v2) .pricing-panel,
+  body:not(.homepage-v2) .review-card {
+    border-color: rgba(185, 151, 109, 0.25);
+    border-radius: 12px;
+    box-shadow: 0 8px 26px rgba(89, 49, 61, 0.045);
+  }
+
+  body:not(.homepage-v2) .info-card,
+  body:not(.homepage-v2) .legal-content section,
+  body:not(.homepage-v2) .service-card,
+  body:not(.homepage-v2) .appointment-steps article,
+  body:not(.homepage-v2) .feature-strip article {
+    background: rgba(255, 250, 247, 0.8);
+  }
+
+  body:not(.homepage-v2) .pricing-section,
+  body:not(.homepage-v2) .reviews-section,
+  body:not(.homepage-v2) .faq-section,
+  body:not(.homepage-v2) .hours-section,
+  body:not(.homepage-v2) .appointment-checklist {
+    background: linear-gradient(180deg, rgba(255, 250, 247, 0.4), rgba(250, 239, 236, 0.44));
+  }
+
+  body:not(.homepage-v2) .town .panorama {
+    border-radius: 8px;
+    box-shadow: 0 14px 34px rgba(89, 49, 61, 0.12);
+  }
+
+  body:not(.homepage-v2) .town .panorama::after {
+    background: linear-gradient(90deg, rgba(78, 45, 54, 0.18), rgba(78, 45, 54, 0.28) 35%, rgba(38, 21, 28, 0.74));
+  }
+
+  body:not(.homepage-v2) .town .panorama h1 {
+    font-family: var(--script);
+    font-size: clamp(3.2rem, 5vw, 5.2rem);
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+
+  body:not(.homepage-v2) .town-body aside {
+    border-color: rgba(185, 151, 109, 0.3);
+    border-radius: 12px;
+    background: linear-gradient(145deg, #fff8f4, #f8ece8);
+    box-shadow: 0 8px 26px rgba(89, 49, 61, 0.05);
+  }
+
+  body:not(.homepage-v2) .town-body aside h2,
+  body:not(.homepage-v2) .town-body article h2 {
+    color: #573940;
+  }
+
+  body:not(.homepage-v2) .footer {
+    border-top-color: rgba(185, 151, 109, 0.28);
+    background: linear-gradient(110deg, #f7e9e7, #fff8f1 62%, #f3e5e1);
+  }
+}
+
+@media (min-width: 761px) and (max-width: 1120px) {
+  body:not(.homepage-v2) .site-header {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2px 24px;
+    padding-block: 8px;
+  }
+
+  body:not(.homepage-v2) .main-nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    width: 100%;
+  }
+}
+
 /* Accueil : privilégier une mise en page éditoriale aux cartes encadrées. */
 .home-page #accueil .hero-copy {
   padding-inline: clamp(18px, 2.4vw, 30px);
