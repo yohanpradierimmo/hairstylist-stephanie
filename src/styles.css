@@ -6308,13 +6308,13 @@ body {
     width: fit-content;
     max-width: 100%;
     margin-bottom: 18px;
-    padding: 6px 12px 8px;
+    padding: 3px 12px 4px;
     border: 1px solid rgba(255, 253, 249, 0.72);
     border-radius: 999px;
     background: rgba(185, 60, 95, 0.48);
     color: var(--cream);
     font-size: clamp(1rem, 5vw, 1.25rem);
-    line-height: 1.15;
+    line-height: 1.05;
     text-shadow: 0 2px 12px rgba(73, 42, 51, 0.22);
   }
 
