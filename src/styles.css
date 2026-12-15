@@ -6295,7 +6295,7 @@ body {
   .home-page .entry-content h1 {
     max-width: 100%;
     width: 100%;
-    margin-bottom: 2px;
+    margin-bottom: 16px;
     color: var(--cream);
     font-size: clamp(2.4rem, 9.5vw, 3.4rem);
     line-height: 1;
@@ -6307,7 +6307,7 @@ body {
     justify-self: center;
     width: fit-content;
     max-width: 100%;
-    margin-bottom: 5px;
+    margin-bottom: 18px;
     padding: 6px 12px 8px;
     border: 1px solid rgba(255, 253, 249, 0.72);
     border-radius: 999px;
@@ -6325,10 +6325,10 @@ body {
   .home-page .entry-content p:not(.kicker):not(.home-slogan) {
     justify-self: center;
     max-width: 320px;
-    margin-bottom: 3px;
+    margin-bottom: 14px;
     color: rgba(255, 253, 249, 0.9);
     font-size: 0.86rem;
-    line-height: 1.38;
+    line-height: 1.45;
   }
 
   .home-page .entry-content .hero-actions {
@@ -6336,15 +6336,15 @@ body {
     justify-self: center;
     align-items: center;
     width: 100%;
-    gap: 6px;
-    margin-top: 4px;
+    gap: 10px;
+    margin-top: 16px;
   }
 
   .home-page .entry-content .hero-actions .button {
-    width: min(100%, 260px);
-    min-height: 38px;
-    padding-inline: 10px;
-    font-size: 0.7rem;
+    width: min(100%, 190px);
+    min-height: 34px;
+    padding-inline: 8px;
+    font-size: 0.62rem;
   }
 
   .main-nav {
