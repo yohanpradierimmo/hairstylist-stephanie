@@ -4618,8 +4618,8 @@ body.lightbox-open {
 
 .home-page > .entry-stage::after {
   background:
-    linear-gradient(90deg, rgba(41, 31, 35, 0.68), rgba(91, 48, 61, 0.28) 52%, rgba(41, 31, 35, 0.56)),
-    radial-gradient(circle at 50% 34%, rgba(255, 201, 212, 0.26), transparent 36%);
+    linear-gradient(90deg, rgba(73, 42, 51, 0.64), rgba(185, 60, 95, 0.34) 52%, rgba(73, 42, 51, 0.54)),
+    radial-gradient(circle at 50% 34%, rgba(255, 201, 212, 0.34), transparent 40%);
 }
 
 .home-page .entry-content {
