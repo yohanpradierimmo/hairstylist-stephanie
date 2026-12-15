@@ -5492,6 +5492,12 @@ body.lightbox-open {
     display: none;
   }
 
+  body.homepage-v2,
+  body:not(.homepage-v2) {
+    background: linear-gradient(180deg, #fffaf7 0%, #fbf3ef 48%, #fffaf7 100%);
+    color: #533d42;
+  }
+
   body:not(.homepage-v2) .page-hero,
   body:not(.homepage-v2) .wedding-hero {
     min-height: clamp(390px, 36vw, 500px);
@@ -7343,4 +7349,613 @@ body:not(.homepage-v2) .wedding-hero-premium .wedding-hero-copy p:not(.kicker) {
 
 body:not(.homepage-v2) .wedding-hero-premium .entry-stats span {
   color: #fffaf2;
+}
+
+/* Reprise globale de la signature d'accueil sur toutes les pages desktop. */
+@media (min-width: 761px) {
+  body.homepage-v2 .site-header,
+  body:not(.homepage-v2) .site-header {
+    position: relative;
+    z-index: 40;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+    gap: 0;
+    width: 100%;
+    height: 54px;
+    min-height: 54px;
+    padding: 0 clamp(24px, 3.6vw, 56px) 0 clamp(220px, 22vw, 300px);
+    border-bottom: 1px solid rgba(151, 110, 93, 0.18);
+    background: rgba(255, 249, 246, 0.97);
+    box-shadow: none;
+    backdrop-filter: blur(12px);
+  }
+
+  body.homepage-v2 .brand,
+  body:not(.homepage-v2) .brand {
+    position: absolute;
+    top: 8px;
+    left: clamp(28px, 4.7vw, 72px);
+    z-index: 5;
+    display: block;
+    flex: none;
+    width: clamp(112px, 13vw, 168px);
+    height: clamp(112px, 13vw, 168px);
+  }
+
+  body.homepage-v2 .brand img,
+  body:not(.homepage-v2) .brand img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 1px solid rgba(182, 155, 123, 0.4);
+    border-radius: 0;
+    object-fit: cover;
+    box-shadow: 0 8px 26px rgba(89, 49, 61, 0.08);
+  }
+
+  body.homepage-v2 .brand span,
+  body:not(.homepage-v2) .brand span,
+  body.homepage-v2 .nav-toggle,
+  body:not(.homepage-v2) .nav-toggle {
+    display: none;
+  }
+
+  body.homepage-v2 .main-nav,
+  body:not(.homepage-v2) .main-nav {
+    display: flex;
+    flex: 1 1 auto;
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+    gap: clamp(11px, 1.65vw, 24px);
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    color: #563b40;
+    font-family: var(--serif);
+    font-size: clamp(0.84rem, 1.05vw, 1.02rem);
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  body.homepage-v2 .main-nav a,
+  body:not(.homepage-v2) .main-nav a {
+    position: relative;
+    display: block;
+    flex: 0 0 auto;
+    width: auto;
+    margin: 0;
+    padding: 8px 0;
+    border: 0;
+    border-radius: 0;
+    color: #563b40;
+    background: transparent;
+    box-shadow: none;
+    font-family: var(--serif);
+    font-size: inherit;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: 1.25;
+    text-align: center;
+    text-transform: none;
+    transform: none;
+    white-space: nowrap;
+  }
+
+  body.homepage-v2 .main-nav a[href*="mariage.html"],
+  body.homepage-v2 .main-nav a[href*="horaires.html"],
+  body.homepage-v2 .main-nav a[href*="avis.html"],
+  body.homepage-v2 .main-nav a[href*="faq.html"],
+  body:not(.homepage-v2) .main-nav a[href*="mariage.html"],
+  body:not(.homepage-v2) .main-nav a[href*="horaires.html"],
+  body:not(.homepage-v2) .main-nav a[href*="avis.html"],
+  body:not(.homepage-v2) .main-nav a[href*="faq.html"] {
+    display: none;
+  }
+
+  body.homepage-v2 .main-nav a[href$="index.html"],
+  body:not(.homepage-v2) .main-nav a[href$="index.html"],
+  body:not(.homepage-v2) .main-nav a[href="/"] { order: 1; }
+  body.homepage-v2 .main-nav a[href*="prestations.html"],
+  body:not(.homepage-v2) .main-nav a[href*="prestations.html"] { order: 2; }
+  body.homepage-v2 .main-nav a[href*="realisations.html"],
+  body:not(.homepage-v2) .main-nav a[href*="realisations.html"] { order: 3; }
+  body.homepage-v2 .main-nav a[href*="secteurs.html"],
+  body:not(.homepage-v2) .main-nav a[href*="secteurs.html"] { order: 4; }
+  body.homepage-v2 .main-nav a[href*="a-propos.html"],
+  body:not(.homepage-v2) .main-nav a[href*="a-propos.html"] { order: 5; }
+  body.homepage-v2 .main-nav a[href*="contact.html"],
+  body:not(.homepage-v2) .main-nav a[href*="contact.html"] { order: 6; }
+  body.homepage-v2 .main-nav a[href*="rdv.html"],
+  body:not(.homepage-v2) .main-nav a[href*="rdv.html"] { order: 7; }
+
+  body.homepage-v2 .main-nav a:not(:first-child)::before,
+  body:not(.homepage-v2) .main-nav a:not(:first-child)::before {
+    position: absolute;
+    top: 50%;
+    left: calc(clamp(11px, 1.65vw, 24px) / -2);
+    display: block;
+    height: 15px;
+    border-left: 1px solid rgba(121, 82, 77, 0.28);
+    content: "";
+    transform: translateY(-50%);
+  }
+
+  body.homepage-v2 .main-nav a[href*="rdv.html"],
+  body:not(.homepage-v2) .main-nav a[href*="rdv.html"] {
+    padding: 7px 15px;
+    border: 1px solid rgba(156, 82, 104, 0.18);
+    border-radius: 999px;
+    color: #fffdf9;
+    background: linear-gradient(135deg, #bd8587, #87515c);
+    box-shadow: 0 5px 15px rgba(132, 72, 89, 0.12);
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.055em;
+    text-transform: uppercase;
+  }
+
+  body.homepage-v2 .main-nav a[href*="rdv.html"]::before,
+  body.homepage-v2 .main-nav a[href*="rdv.html"]::after,
+  body:not(.homepage-v2) .main-nav a[href*="rdv.html"]::before,
+  body:not(.homepage-v2) .main-nav a[href*="rdv.html"]::after {
+    display: none;
+  }
+
+  body.homepage-v2 .main-nav a.active::after,
+  body:not(.homepage-v2) .main-nav a.active::after {
+    bottom: 1px;
+    height: 1px;
+    background: #b38755;
+    transform: scaleX(1);
+  }
+
+  /* Les pages de contenu reprennent le hero partagé de l'accueil : image à droite,
+     texte posé sur un fondu crème/rosé à gauche. */
+  body:not(.homepage-v2) .page-hero {
+    position: relative;
+    display: block;
+    min-height: clamp(380px, 34vw, 460px);
+    padding: 54px 43vw 54px clamp(225px, 22vw, 300px);
+    overflow: hidden;
+    border: 0;
+    border-bottom: 1px solid rgba(185, 151, 109, 0.22);
+    background: linear-gradient(110deg, #f8ece8 0%, #f6e5e2 65%, #f5e8e1 100%);
+  }
+
+  body:not(.homepage-v2) .page-hero::after {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(90deg, rgba(248, 236, 232, 0.99) 0%, rgba(248, 236, 232, 0.94) 36%, rgba(248, 236, 232, 0.66) 53%, rgba(248, 236, 232, 0.02) 76%);
+    content: "";
+    pointer-events: none;
+  }
+
+  body:not(.homepage-v2) .page-hero .page-hero-copy {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    max-width: 660px;
+    padding: 0 0 0 20px;
+    border: 0;
+    border-left: 1px solid rgba(179, 135, 85, 0.56);
+    background: transparent;
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+
+  body:not(.homepage-v2) .page-hero .page-hero-media {
+    position: absolute;
+    inset: 0 0 0 auto;
+    z-index: 0;
+    width: 55%;
+    max-width: none;
+    min-height: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  body:not(.homepage-v2) .page-hero .page-hero-media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    border-radius: 0;
+    object-fit: cover;
+  }
+
+  body:not(.homepage-v2) .page-hero .page-hero-media.logo-panel {
+    inset: 8% 6% 8% auto;
+    z-index: 2;
+    width: 38%;
+    height: 84%;
+    min-height: 0;
+    padding: 28px;
+    border: 1px solid rgba(179, 135, 85, 0.2);
+    border-radius: 4px;
+    background: rgba(255, 249, 246, 0.72);
+    box-shadow: 0 12px 32px rgba(89, 49, 61, 0.07);
+  }
+
+  body:not(.homepage-v2) .page-hero .page-hero-media.logo-panel img {
+    width: min(100%, 300px);
+    height: auto;
+    min-height: 0;
+    object-fit: contain;
+  }
+
+  body:not(.homepage-v2) .page-hero .page-hero-copy h1 {
+    margin: 0 0 12px;
+    color: #53363e;
+    font-size: clamp(2.8rem, 4.4vw, 4.65rem);
+    line-height: 0.98;
+  }
+
+  body:not(.homepage-v2) .page-hero .page-hero-copy .script-name {
+    color: #94586c;
+  }
+
+  body:not(.homepage-v2) .page-hero .page-hero-copy .kicker,
+  body:not(.homepage-v2) .page-hero .page-hero-copy .section-label {
+    color: #a77a48;
+  }
+
+  body:not(.homepage-v2) .page-hero .page-hero-copy p:not(.kicker) {
+    max-width: 50ch;
+    color: #6d5559;
+    font-size: clamp(1rem, 1.3vw, 1.16rem);
+    line-height: 1.55;
+  }
+
+  body:not(.homepage-v2) .page-hero .hero-actions {
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  body:not(.homepage-v2) .page-hero .hero-actions .button {
+    min-height: 43px;
+    padding-inline: 17px;
+    border-radius: 999px;
+    font-family: var(--serif);
+    font-size: 0.76rem;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+  }
+
+  /* Une palette et des respirations communes aux sections, tarifs, galeries et FAQ. */
+  body:not(.homepage-v2) main > .section {
+    position: relative;
+    padding: clamp(46px, 5.2vw, 76px) clamp(34px, 6vw, 86px);
+    border: 0;
+    border-bottom: 1px solid rgba(185, 151, 109, 0.16);
+    background: transparent;
+    color: #533d42;
+  }
+
+  body:not(.homepage-v2) main > .section:nth-of-type(even) {
+    background: linear-gradient(110deg, rgba(250, 239, 236, 0.62), rgba(255, 250, 247, 0.3) 55%, rgba(249, 240, 230, 0.4));
+  }
+
+  body:not(.homepage-v2) .section-heading {
+    max-width: 880px;
+    margin-bottom: clamp(26px, 3.3vw, 42px);
+  }
+
+  body:not(.homepage-v2) .section-heading .section-label,
+  body:not(.homepage-v2) .section-label {
+    color: #a77a48;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+
+  body:not(.homepage-v2) .section-heading h2,
+  body:not(.homepage-v2) .info-page h2,
+  body:not(.homepage-v2) .legal-page h2 {
+    margin-bottom: 12px;
+    color: #57383f;
+    font-family: var(--serif);
+    font-size: clamp(2rem, 3.1vw, 3rem);
+    font-weight: 500;
+    line-height: 1.04;
+  }
+
+  body:not(.homepage-v2) .section-heading p,
+  body:not(.homepage-v2) .info-page p,
+  body:not(.homepage-v2) .legal-page p {
+    color: #766368;
+    line-height: 1.65;
+  }
+
+  body:not(.homepage-v2) .section-heading h2::after {
+    display: block;
+    width: 54px;
+    height: 1px;
+    margin-top: 14px;
+    background: linear-gradient(90deg, #b38755, rgba(179, 135, 85, 0.1));
+    content: "";
+  }
+
+  body:not(.homepage-v2) .section-heading.compact h2::after {
+    display: none;
+  }
+
+  body:not(.homepage-v2) .services-grid,
+  body:not(.homepage-v2) .feature-strip,
+  body:not(.homepage-v2) .page-link-grid,
+  body:not(.homepage-v2) .area-grid,
+  body:not(.homepage-v2) .appointment-steps,
+  body:not(.homepage-v2) .wedding-steps,
+  body:not(.homepage-v2) .info-page {
+    gap: clamp(18px, 2.4vw, 32px);
+    border: 0;
+  }
+
+  body:not(.homepage-v2) .service-card,
+  body:not(.homepage-v2) .feature-strip article,
+  body:not(.homepage-v2) .page-link-card,
+  body:not(.homepage-v2) .area-grid article,
+  body:not(.homepage-v2) .appointment-steps article,
+  body:not(.homepage-v2) .wedding-steps article,
+  body:not(.homepage-v2) .info-card {
+    min-height: 100%;
+    padding: clamp(22px, 2.5vw, 34px);
+    border: 1px solid rgba(179, 135, 85, 0.22);
+    border-radius: 18px;
+    background: linear-gradient(145deg, rgba(255, 253, 250, 0.96), rgba(250, 239, 236, 0.74));
+    box-shadow: 0 12px 30px rgba(89, 49, 61, 0.07);
+    transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+  }
+
+  body:not(.homepage-v2) .service-card:hover,
+  body:not(.homepage-v2) .page-link-card:hover,
+  body:not(.homepage-v2) .area-grid article:hover,
+  body:not(.homepage-v2) .info-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(179, 135, 85, 0.42);
+    box-shadow: 0 18px 38px rgba(89, 49, 61, 0.11);
+  }
+
+  body:not(.homepage-v2) .service-card h3,
+  body:not(.homepage-v2) .page-link-card h3,
+  body:not(.homepage-v2) .area-grid h3,
+  body:not(.homepage-v2) .appointment-steps h3,
+  body:not(.homepage-v2) .wedding-steps h3,
+  body:not(.homepage-v2) .info-card h2 {
+    color: #63434a;
+    font-family: var(--serif);
+    font-size: clamp(1.35rem, 1.7vw, 1.7rem);
+    font-weight: 500;
+  }
+
+  body:not(.homepage-v2) .appointment-steps span,
+  body:not(.homepage-v2) .wedding-steps span {
+    color: #ae7f4b;
+  }
+
+  body:not(.homepage-v2) .gallery-section-luxe,
+  body:not(.homepage-v2) .wedding-creations-dark,
+  body:not(.homepage-v2) .wedding-style-nav,
+  body:not(.homepage-v2) .reviews-section,
+  body:not(.homepage-v2) .faq-section,
+  body:not(.homepage-v2) .hours-section,
+  body:not(.homepage-v2) .appointment-section,
+  body:not(.homepage-v2) .appointment-checklist,
+  body:not(.homepage-v2) .pricing-section,
+  body:not(.homepage-v2) .service-area-section {
+    color: #533d42;
+    background: linear-gradient(115deg, rgba(250, 238, 235, 0.82), rgba(255, 250, 247, 0.92) 58%, rgba(249, 240, 230, 0.7));
+  }
+
+  body:not(.homepage-v2) .gallery-section-luxe .section-label,
+  body:not(.homepage-v2) .gallery-section-luxe h2,
+  body:not(.homepage-v2) .gallery-section-luxe p,
+  body:not(.homepage-v2) .wedding-creations-dark .section-label,
+  body:not(.homepage-v2) .wedding-creations-dark h2,
+  body:not(.homepage-v2) .wedding-creations-dark p,
+  body:not(.homepage-v2) .wedding-style-nav .section-label,
+  body:not(.homepage-v2) .wedding-style-nav h2,
+  body:not(.homepage-v2) .wedding-style-nav p {
+    color: #6b5157;
+  }
+
+  body:not(.homepage-v2) .gallery-grid,
+  body:not(.homepage-v2) .wedding-gallery-grid,
+  body:not(.homepage-v2) .mood-grid,
+  body:not(.homepage-v2) .wedding-creation-grid {
+    gap: 12px;
+  }
+
+  body:not(.homepage-v2) .gallery-item,
+  body:not(.homepage-v2) .wedding-creation-grid figure,
+  body:not(.homepage-v2) .mood-grid figure {
+    overflow: hidden;
+    border: 0;
+    border-radius: 8px;
+    background: #f2e5e1;
+    box-shadow: 0 8px 22px rgba(89, 49, 61, 0.08);
+  }
+
+  body:not(.homepage-v2) .gallery-item img {
+    transition: transform 320ms ease;
+  }
+
+  body:not(.homepage-v2) .gallery-item figcaption {
+    background: linear-gradient(to top, rgba(65, 39, 45, 0.7), transparent);
+  }
+
+  body:not(.homepage-v2) .gallery-filters button,
+  body:not(.homepage-v2) .pricing-tabs button,
+  body:not(.homepage-v2) .wedding-gallery-filters button {
+    min-height: 38px;
+    padding-inline: 16px;
+    border: 1px solid rgba(179, 135, 85, 0.34);
+    border-radius: 999px;
+    color: #694b50;
+    background: rgba(255, 250, 247, 0.86);
+    box-shadow: none;
+  }
+
+  body:not(.homepage-v2) .gallery-filters button.active,
+  body:not(.homepage-v2) .pricing-tabs button.active,
+  body:not(.homepage-v2) .wedding-gallery-filters button.active {
+    border-color: #9c5268;
+    color: #fffaf7;
+    background: linear-gradient(135deg, #bd7d8c, #925367);
+  }
+
+  body:not(.homepage-v2) .pricing-panel,
+  body:not(.homepage-v2) .legal-content section,
+  body:not(.homepage-v2) .faq-list details,
+  body:not(.homepage-v2) .hours-list,
+  body:not(.homepage-v2) .reservation-form {
+    padding: clamp(22px, 3vw, 38px);
+    border: 1px solid rgba(179, 135, 85, 0.2);
+    border-radius: 18px;
+    background: rgba(255, 252, 249, 0.86);
+    box-shadow: 0 12px 30px rgba(89, 49, 61, 0.065);
+  }
+
+  body:not(.homepage-v2) .price-group,
+  body:not(.homepage-v2) .price-row,
+  body:not(.homepage-v2) .hours-list div {
+    border-color: rgba(179, 135, 85, 0.22);
+  }
+
+  body:not(.homepage-v2) .price-group h3,
+  body:not(.homepage-v2) .price-row strong,
+  body:not(.homepage-v2) .hours-list strong {
+    color: #62434a;
+    font-family: var(--serif);
+  }
+
+  body:not(.homepage-v2) .reviews-score,
+  body:not(.homepage-v2) .review-card,
+  body:not(.homepage-v2) .reviews-marquee {
+    border: 1px solid rgba(179, 135, 85, 0.2);
+    border-radius: 16px !important;
+    background: rgba(255, 252, 249, 0.82);
+    box-shadow: 0 10px 24px rgba(89, 49, 61, 0.06);
+  }
+
+  body:not(.homepage-v2) .reviews-score strong,
+  body:not(.homepage-v2) .review-card h3 {
+    color: #68484d;
+    font-family: var(--serif);
+  }
+
+  body:not(.homepage-v2) .faq-list summary {
+    color: #60434a;
+  }
+
+  body:not(.homepage-v2) .hours-card {
+    min-height: 0;
+    padding: 22px;
+    border: 1px solid rgba(179, 135, 85, 0.22);
+    border-radius: 16px;
+    color: #5d4248;
+    background: rgba(255, 252, 249, 0.8);
+    box-shadow: 0 10px 24px rgba(89, 49, 61, 0.06);
+  }
+
+  body:not(.homepage-v2) .hours-card span,
+  body:not(.homepage-v2) .hours-card p {
+    color: #766368;
+  }
+
+  body:not(.homepage-v2) .hours-card .button {
+    color: #fffaf7;
+    background: linear-gradient(135deg, #bd7d8c, #925367);
+  }
+
+  body:not(.homepage-v2) .contact-redesign {
+    background: linear-gradient(110deg, #f8ece8, #fff8f4 57%, #f5e8e1);
+  }
+
+  body:not(.homepage-v2) .contact-redesign::before {
+    border: 0;
+    border-radius: 0;
+    background: linear-gradient(90deg, rgba(255, 249, 246, 0.25), transparent);
+  }
+
+  body:not(.homepage-v2) .contact-hero-copy,
+  body:not(.homepage-v2) .contact-hero-panel,
+  body:not(.homepage-v2) .contact-channel-card,
+  body:not(.homepage-v2) .contact-salon-card,
+  body:not(.homepage-v2) .contact-practical-grid article {
+    border-color: rgba(179, 135, 85, 0.24);
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(89, 49, 61, 0.055);
+  }
+
+  body:not(.homepage-v2) .contact-section.contact-section--final {
+    border-block: 1px solid rgba(179, 135, 85, 0.24);
+    background: linear-gradient(110deg, rgba(250, 238, 235, 0.84), rgba(255, 250, 247, 0.82) 58%, rgba(249, 240, 230, 0.64));
+  }
+
+  body:not(.homepage-v2) .info-page {
+    padding: 54px clamp(34px, 6vw, 86px);
+  }
+
+  body:not(.homepage-v2) .info-page,
+  body:not(.homepage-v2) .legal-content {
+    color: #5d474c;
+    line-height: 1.7;
+  }
+
+  body:not(.homepage-v2) .info-page > section,
+  body:not(.homepage-v2) .legal-content > section {
+    margin-bottom: 22px;
+    padding: clamp(22px, 2.8vw, 36px);
+    border: 1px solid rgba(179, 135, 85, 0.18);
+    border-radius: 16px;
+    background: rgba(255, 252, 249, 0.7);
+  }
+
+  body:not(.homepage-v2) .town .panorama {
+    min-height: 360px;
+    background-position: center;
+  }
+
+  body:not(.homepage-v2) .town .panorama {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 1120px) {
+  body.homepage-v2 .site-header,
+  body:not(.homepage-v2) .site-header {
+    height: auto;
+    min-height: 54px;
+    flex-wrap: wrap;
+    padding: 5px 24px 5px 155px;
+  }
+
+  body.homepage-v2 .brand,
+  body:not(.homepage-v2) .brand {
+    width: 112px;
+    height: 112px;
+  }
+
+  body.homepage-v2 .main-nav,
+  body:not(.homepage-v2) .main-nav {
+    flex-wrap: wrap;
+    gap: 3px 14px;
+  }
+
+  body:not(.homepage-v2) .page-hero {
+    padding-left: clamp(155px, 17vw, 220px);
+    padding-right: 42vw;
+  }
+
+  body:not(.homepage-v2) .contact-redesign {
+    padding-left: clamp(155px, 17vw, 220px);
+  }
 }
