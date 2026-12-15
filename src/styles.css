@@ -9450,3 +9450,39 @@ body:not(.homepage-v2) .wedding-hero-premium .entry-stats span {
     font-size: 0.55rem;
   }
 }
+
+/* Bouton SMS flottant mobile : rose poudré et carré aux coins doux. */
+@media (max-width: 760px) {
+  .floating-contact--mobile {
+    display: inline-flex;
+    width: 68px;
+    height: 68px;
+    min-height: 68px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 1px solid #e9c8d1;
+    border-radius: 19px;
+    color: #966375;
+    background: linear-gradient(145deg, #fff8f8, #f3dfe4);
+    box-shadow: 0 8px 22px rgba(157, 96, 118, 0.14), 0 1px 0 rgba(255, 255, 255, 0.8) inset;
+    backdrop-filter: none;
+  }
+
+  .floating-contact--mobile::before {
+    display: grid;
+    width: 100%;
+    height: 100%;
+    place-items: center;
+    border: 0;
+    border-radius: inherit;
+    color: #966375;
+    background: transparent;
+    box-shadow: none;
+    font-size: 0.68rem;
+    font-weight: 750;
+    letter-spacing: 0.08em;
+    line-height: 1.12;
+    text-shadow: none;
+  }
+}
