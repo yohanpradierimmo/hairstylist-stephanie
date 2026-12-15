@@ -9068,6 +9068,27 @@ body:not(.homepage-v2) .wedding-hero-premium .entry-stats span {
       linear-gradient(180deg, #fcf3f2 0%, #fffaf8 52%, #f8ecef 100%);
   }
 
+  /* Retour au pictogramme hamburger fin de l’ancienne version mobile. */
+  .nav-toggle {
+    display: block;
+    width: 42px;
+    height: 42px;
+    padding: 10px;
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    background: var(--cream);
+    box-shadow: none;
+  }
+
+  .nav-toggle span {
+    display: block;
+    width: auto;
+    height: 1px;
+    margin: 5px 0;
+    border-radius: 0;
+    background: var(--ink);
+  }
+
   .main-nav a[href*="rdv.html"] {
     margin: 0;
     border: 0;
