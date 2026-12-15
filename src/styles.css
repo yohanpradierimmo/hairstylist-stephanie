@@ -9461,11 +9461,11 @@ body:not(.homepage-v2) .wedding-hero-premium .entry-stats span {
     align-items: center;
     justify-content: center;
     padding: 0;
-    border: 1px solid #e9c8d1;
+    border: 3px solid #d99aaf;
     border-radius: 19px;
     color: #966375;
     background: linear-gradient(145deg, #fff8f8, #f3dfe4);
-    box-shadow: 0 8px 22px rgba(157, 96, 118, 0.14), 0 1px 0 rgba(255, 255, 255, 0.8) inset;
+    box-shadow: 0 0 0 2px rgba(255, 248, 250, 0.92), 0 8px 22px rgba(157, 96, 118, 0.2), 0 1px 0 rgba(255, 255, 255, 0.8) inset;
     backdrop-filter: none;
   }
 
