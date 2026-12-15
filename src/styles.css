@@ -5201,17 +5201,17 @@ main .page-hero-copy::after {
 
 /* Boutons de contact : repères visuels inspirés de chaque service. */
 main .contact-section.contact-section--final .button[href^="tel:"] {
-  color: #fff;
-  border-color: #188452;
-  background: #188452;
-  box-shadow: 0 10px 24px rgba(24, 132, 82, 0.18);
+  color: #4d2f39;
+  border-color: rgba(212, 175, 55, 0.56);
+  background: linear-gradient(135deg, #d9b45b, #f2d89a);
+  box-shadow: 0 10px 24px rgba(212, 175, 55, 0.2);
 }
 
 main .contact-section.contact-section--final .button[href^="sms:"] {
-  color: #fff;
-  border-color: #3278c8;
-  background: #3278c8;
-  box-shadow: 0 10px 24px rgba(50, 120, 200, 0.16);
+  color: #603c48;
+  border-color: #e7bdc9;
+  background: linear-gradient(135deg, #fff1f4, #f3d9e1);
+  box-shadow: 0 10px 24px rgba(185, 60, 95, 0.12);
 }
 
 main .contact-section.contact-section--final .button[href*="instagram.com"] {
@@ -5228,12 +5228,17 @@ main .contact-section.contact-section--final .button[href*="wa.me"] {
   box-shadow: 0 10px 24px rgba(30, 169, 82, 0.22);
 }
 
-main .contact-section.contact-section--final .button[href^="tel:"]::before,
-main .contact-section.contact-section--final .button[href^="sms:"]::before,
 main .contact-section.contact-section--final .button[href*="instagram.com"]::before,
 main .contact-section.contact-section--final .button[href*="wa.me"]::before {
   color: #fff;
   background: rgba(255, 255, 255, 0.18);
+  box-shadow: none;
+}
+
+main .contact-section.contact-section--final .button[href^="tel:"]::before,
+main .contact-section.contact-section--final .button[href^="sms:"]::before {
+  color: #603c48;
+  background: rgba(255, 255, 255, 0.58);
   box-shadow: none;
 }
 
