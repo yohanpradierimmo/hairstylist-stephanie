@@ -5404,6 +5404,53 @@ main a.button[href*="wa.me"]:hover {
   }
 }
 
+/* Les deux bandeaux restent défilants sur l'accueil, y compris sur mobile. */
+.home-page .home-photo-showcase {
+  padding-bottom: clamp(42px, 5vw, 72px);
+}
+
+.home-page .home-testimonials {
+  padding-top: clamp(46px, 6vw, 82px);
+}
+
+@media (max-width: 760px) {
+  .home-page .reviews-marquee::before,
+  .home-page .reviews-marquee::after {
+    display: block;
+  }
+
+  .home-page .reviews-marquee-track {
+    display: flex;
+    grid-template-columns: none;
+    width: max-content;
+    gap: 12px;
+    padding: 14px;
+    animation: reviewsMarquee 46s linear infinite;
+  }
+
+  .home-page .reviews-marquee-track > .review-card[aria-hidden="true"] {
+    display: grid;
+  }
+
+  .home-page .reviews-marquee .review-card {
+    flex: 0 0 min(78vw, 310px);
+    min-height: 230px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-page .reviews-marquee-track {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    animation: none;
+  }
+
+  .home-page .reviews-marquee-track > .review-card[aria-hidden="true"] {
+    display: none;
+  }
+}
+
 .contact-redesign a.contact-channel-card[href^="tel:"] {
   color: #59464a;
   background: linear-gradient(135deg, rgba(247, 237, 207, 0.62), rgba(234, 220, 178, 0.42));
