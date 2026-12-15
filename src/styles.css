@@ -4924,3 +4924,272 @@ body.lightbox-open {
     border-radius: 0;
   }
 }
+
+/* Finition commune du site : fonds continus, repères fins plutôt que cadres. */
+body {
+  background: linear-gradient(180deg, #fffaf7 0%, #fff7f7 28%, #fff5f6 62%, #fffaf7 100%);
+}
+
+.site-header {
+  border-bottom-color: rgba(157, 99, 123, 0.14);
+  background: rgba(255, 250, 247, 0.9);
+  box-shadow: none;
+}
+
+.page-hero-luxe {
+  background: linear-gradient(125deg, rgba(255, 250, 247, 0.96), rgba(255, 241, 245, 0.9) 54%, rgba(249, 239, 224, 0.72));
+}
+
+.intro-section,
+.intro-section-luxe,
+main > .section:not(.gallery-section):not(.wedding-creations-dark),
+.info-page,
+.legal-page {
+  background: transparent;
+}
+
+.intro-section {
+  border-color: rgba(157, 99, 123, 0.16);
+}
+
+main .hero-copy,
+main .page-hero-copy {
+  border: 0;
+  border-left: 2px solid rgba(185, 60, 95, 0.28);
+  background: rgba(255, 250, 247, 0.62);
+  box-shadow: none;
+  backdrop-filter: blur(2px);
+}
+
+main .hero-copy::after,
+main .page-hero-copy::after {
+  content: none;
+}
+
+.feature-strip,
+.page-link-grid,
+.services-grid,
+.area-grid,
+.appointment-steps {
+  gap: clamp(16px, 2.2vw, 28px);
+  border: 0;
+}
+
+.feature-strip article,
+.page-link-card,
+.home-page .page-link-card,
+.service-card,
+.area-grid article,
+.area-cities,
+.pricing-panel,
+.appointment-steps article,
+.hours-card,
+.hours-list,
+.faq-list details,
+.info-card,
+.legal-content section,
+.reviews-marquee,
+.review-card,
+.editorial-card,
+.image-card {
+  border: 0;
+  border-top: 1px solid rgba(157, 99, 123, 0.18);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.feature-strip article,
+.page-link-card,
+.service-card,
+.area-grid article,
+.appointment-steps article {
+  min-height: 0;
+  padding: clamp(18px, 2.4vw, 28px) 6px;
+}
+
+.feature-strip article:hover,
+.page-link-card:hover,
+.service-card:hover,
+.area-grid article:hover {
+  box-shadow: none;
+  transform: translateY(-2px);
+}
+
+.area-cities,
+.pricing-panel,
+.hours-list,
+.faq-list details,
+.info-card,
+.legal-content section,
+.reviews-marquee,
+.editorial-card {
+  padding-inline: clamp(4px, 1vw, 12px);
+}
+
+.reviews-score {
+  min-height: 0;
+  padding: clamp(20px, 3vw, 32px);
+  border: 0;
+  border-left: 2px solid rgba(185, 60, 95, 0.35);
+  border-radius: 0 !important;
+  color: var(--ink);
+  background: transparent;
+  box-shadow: none;
+}
+
+.reviews-score p {
+  color: var(--muted);
+}
+
+.reviews-score .button {
+  color: var(--cream);
+  background: var(--berry);
+}
+
+.review-card {
+  padding: clamp(18px, 2.4vw, 26px);
+  border-radius: 0 !important;
+}
+
+.hours-card {
+  min-height: 0;
+  padding: clamp(22px, 3vw, 34px);
+  color: var(--ink);
+  background: transparent;
+}
+
+.hours-card p {
+  color: var(--muted);
+}
+
+.hours-card .button {
+  color: var(--cream);
+  border-color: var(--berry);
+  background: var(--berry);
+}
+
+.hours-list {
+  padding: 0;
+}
+
+.hours-list div {
+  border-color: rgba(157, 99, 123, 0.16);
+}
+
+.faq-list details[open] {
+  border-top-color: rgba(185, 60, 95, 0.36);
+}
+
+.editorial-card.tall,
+.editorial-card.blush {
+  background: transparent;
+}
+
+.image-card,
+.mood-grid figure,
+.gallery-item,
+.wedding-hero-gallery figure {
+  border: 0;
+  box-shadow: none;
+}
+
+.contact-section,
+.contact-section.contact-section--final {
+  background: linear-gradient(105deg, rgba(255, 237, 241, 0.72), rgba(255, 250, 247, 0.64) 58%, rgba(249, 239, 224, 0.4));
+}
+
+.contact-section.contact-section--final {
+  margin: 0;
+  padding-inline: clamp(22px, 6vw, 84px);
+  border: 0;
+  border-block: 1px solid rgba(157, 99, 123, 0.16);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.home-page .page-link-card {
+  padding: clamp(18px, 2.4vw, 28px) 6px;
+  border: 0;
+  border-top: 1px solid rgba(157, 99, 123, 0.18);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.home-page .contact-section.contact-section--final {
+  margin: 0;
+  padding-inline: clamp(22px, 6vw, 84px);
+  border: 0;
+  border-block: 1px solid rgba(157, 99, 123, 0.16);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.contact-section.contact-section--final::before {
+  width: 3px;
+  background: linear-gradient(180deg, rgba(212, 175, 55, 0.58), rgba(228, 88, 124, 0.42));
+}
+
+.contact-section.contact-section--final::after {
+  content: none;
+}
+
+.contact-redesign .contact-hero-copy,
+.contact-redesign .contact-hero-panel,
+.contact-redesign .contact-channel-card,
+.contact-redesign .contact-salon-card,
+.contact-redesign .contact-practical-grid article {
+  border: 0;
+  box-shadow: none;
+}
+
+.contact-redesign .contact-channel-card,
+.contact-redesign .contact-practical-grid article {
+  border-top: 1px solid rgba(157, 99, 123, 0.18);
+  border-radius: 0;
+  background: transparent;
+}
+
+.contact-redesign .contact-salon-card {
+  background: transparent;
+}
+
+.contact-redesign .contact-channel-card.is-featured {
+  border-top-color: rgba(185, 60, 95, 0.42);
+  background: transparent;
+}
+
+.footer {
+  background: #503843;
+}
+
+@media (min-width: 761px) {
+  .home-page .scroll-cue {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .feature-strip,
+  .page-link-grid,
+  .services-grid,
+  .area-grid,
+  .appointment-steps,
+  .faq-list,
+  .reviews-layout,
+  .hours-layout,
+  .info-page {
+    gap: 12px;
+  }
+
+  .contact-section.contact-section--final {
+    padding-inline: 24px;
+  }
+
+  .contact-redesign .contact-salon-card,
+  .contact-redesign .contact-practical-grid article,
+  .contact-redesign .contact-channel-card {
+    padding-inline: 4px;
+  }
+}
