@@ -4817,3 +4817,110 @@ body.lightbox-open {
     border-radius: 22px;
   }
 }
+
+/* Accueil : privilégier une mise en page éditoriale aux cartes encadrées. */
+.home-page #accueil .hero-copy {
+  padding-inline: clamp(18px, 2.4vw, 30px);
+  border: 0;
+  border-left: 2px solid rgba(185, 60, 95, 0.3);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.home-page #accueil .hero-copy::after {
+  content: none;
+}
+
+.home-page .quick-contact {
+  border: 0;
+  border-top: 1px solid rgba(185, 60, 95, 0.2);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.home-page .experience-steps {
+  gap: clamp(16px, 2.4vw, 32px);
+  border: 0;
+}
+
+.home-page .experience-steps article {
+  border: 0;
+  border-top: 1px solid rgba(185, 60, 95, 0.2);
+  background: transparent;
+}
+
+.home-page .signature-panel {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.home-page .signature-visual img {
+  border: 0;
+  box-shadow: none;
+}
+
+.home-page .page-link-grid {
+  row-gap: 8px;
+}
+
+.home-page .page-link-card {
+  padding: 16px 8px 18px;
+  border: 0;
+  border-bottom: 1px solid rgba(185, 60, 95, 0.18);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.home-page .page-link-card:hover {
+  background: rgba(255, 233, 237, 0.32);
+  box-shadow: none;
+  transform: none;
+}
+
+.home-page .contact-section.contact-section--final {
+  margin: 0;
+  padding-inline: clamp(22px, 6vw, 84px);
+  border: 0;
+  border-block: 1px solid rgba(185, 60, 95, 0.16);
+  border-radius: 0;
+  background:
+    linear-gradient(110deg, rgba(255, 233, 237, 0.72), rgba(255, 253, 249, 0.82) 62%, rgba(248, 233, 210, 0.42)),
+    var(--cream);
+  box-shadow: none;
+}
+
+.home-page .contact-section.contact-section--final::before {
+  width: 3px;
+  background: linear-gradient(180deg, rgba(212, 175, 55, 0.62), rgba(228, 88, 124, 0.48));
+}
+
+.home-page .contact-section.contact-section--final::after {
+  content: none;
+}
+
+@media (max-width: 760px) {
+  .home-page #accueil .hero-copy {
+    padding: 8px 10px 8px 16px;
+  }
+
+  .home-page .signature-panel {
+    padding: 0;
+  }
+
+  .home-page .page-link-card {
+    padding: 15px 4px 17px;
+  }
+
+  .home-page .contact-section.contact-section--final {
+    margin: 0;
+    padding-inline: 24px;
+    border-radius: 0;
+  }
+}
