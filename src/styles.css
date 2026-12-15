@@ -7323,3 +7323,24 @@ body {
     display: none !important;
   }
 }
+
+/* Contraste renforcé sur le hero mariage posé sur la photo du château. */
+body:not(.homepage-v2) .wedding-hero-premium h1,
+body:not(.homepage-v2) .wedding-hero-premium .kicker {
+  color: #fffaf2;
+  text-shadow: 0 2px 18px rgba(37, 17, 24, 0.7);
+}
+
+body:not(.homepage-v2) .wedding-hero-premium .script-name {
+  color: #ffe7b5;
+  text-shadow: 0 2px 18px rgba(37, 17, 24, 0.76);
+}
+
+body:not(.homepage-v2) .wedding-hero-premium .wedding-hero-copy p:not(.kicker) {
+  color: #fff3df;
+  text-shadow: 0 2px 12px rgba(37, 17, 24, 0.82);
+}
+
+body:not(.homepage-v2) .wedding-hero-premium .entry-stats span {
+  color: #fffaf2;
+}
