@@ -6295,24 +6295,21 @@ body {
   }
 
   .home-page .entry-content p.home-slogan {
-    max-width: 330px;
+    width: fit-content;
+    max-width: 100%;
     margin-bottom: 16px;
-    padding: 6px 12px 10px;
-    color: var(--blush-100);
-    font-size: clamp(1.35rem, 7vw, 2rem);
-    line-height: 1;
-    text-shadow: 0 12px 34px rgba(185, 60, 95, 0.32);
+    padding: 8px 16px 10px;
+    border: 1px solid rgba(255, 253, 249, 0.72);
+    border-radius: 999px;
+    background: rgba(185, 60, 95, 0.48);
+    color: var(--cream);
+    font-size: clamp(1.05rem, 5.2vw, 1.4rem);
+    line-height: 1.15;
+    text-shadow: 0 2px 12px rgba(73, 42, 51, 0.22);
   }
 
   .home-page .entry-content p.home-slogan::before {
-    position: absolute;
-    inset: 50% 0 auto;
-    width: auto;
-    height: 0.58em;
-    border-radius: 999px;
-    background: rgba(255, 201, 212, 0.34);
-    transform: translateY(-38%);
-    z-index: -1;
+    display: none;
   }
 
   .home-page .entry-content p:not(.kicker):not(.home-slogan) {
