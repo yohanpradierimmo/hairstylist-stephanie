@@ -24,9 +24,10 @@
     <meta name="twitter:image" content="https://hairstylist-stephanie.com/assets/brand/social-share-facebook.jpg">
     <meta name="twitter:image:alt" content="Stéphanie Hairstylist, coiffeuse à domicile">
     <link rel="icon" href="/assets/brand/logo-2026.jpg">
-    <link rel="stylesheet" href="/src/styles.css?v=20261215-brand-layout-5">
+    <link rel="stylesheet" href="/src/styles.css?v=20261215-reservation-form-1">
     <script defer src="/src/content.js?v=20260916-realisations-photos-2"></script>
     <script defer src="/src/app.js?v=20260916-sector-zone-loire-exclusions"></script>
+    <script defer src="/src/rdv.js?v=20261215-reservation-form-1"></script>
     <script defer src="/stephanie-analytics/consent.js?v=20261029-4"></script>
     <script defer src="/stephanie-analytics/tracker.js?v=20261029-4"></script>
   </head>
@@ -60,7 +61,7 @@
           <h1><span class="script-name">Bien</span> préparer</h1>
           <p>Un rendez-vous réussi commence par un échange clair: votre envie, l'état actuel de vos cheveux, le secteur de déplacement et le temps nécessaire.</p>
           <div class="hero-actions">
-            <a class="button primary" href="tel:+33786108335">Appeler</a>
+            <a class="button primary" href="#reservation-form">Préparer ma demande</a>
             <a class="button secondary" href="sms:+33786108335">Envoyer un SMS</a>
           </div>
         </div>
@@ -120,7 +121,69 @@
         </div>
       </section>
 
-            <section class="contact-section contact-section--final">
+      <section class="section reservation-form-section" id="reservation-form" aria-labelledby="reservation-form-title">
+        <div class="section-heading">
+          <p class="section-label">Votre demande</p>
+          <h2 id="reservation-form-title">Préparez votre message à Stéphanie.</h2>
+          <p>Remplissez les quelques informations utiles. Le site préparera un message que vous pourrez relire, puis envoyer par SMS ou WhatsApp.</p>
+        </div>
+        <form class="reservation-form" id="reservation-message-form" aria-describedby="reservation-privacy-note">
+          <div class="reservation-fields">
+            <div class="reservation-field">
+              <label for="reservation-last-name">Nom</label>
+              <input id="reservation-last-name" name="lastName" autocomplete="family-name" required>
+            </div>
+            <div class="reservation-field">
+              <label for="reservation-first-name">Prénom</label>
+              <input id="reservation-first-name" name="firstName" autocomplete="given-name" required>
+            </div>
+            <div class="reservation-field">
+              <label for="reservation-phone">Votre numéro de téléphone</label>
+              <input id="reservation-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+            </div>
+            <div class="reservation-field">
+              <label for="reservation-address">Adresse du rendez-vous</label>
+              <input id="reservation-address" name="address" autocomplete="street-address" required>
+            </div>
+            <div class="reservation-field">
+              <label for="reservation-city">Ville</label>
+              <input id="reservation-city" name="city" autocomplete="address-level2" required>
+            </div>
+            <div class="reservation-field">
+              <label for="reservation-service">Prestation souhaitée</label>
+              <select id="reservation-service" name="service" required>
+                <option value="" selected disabled>Choisir une prestation</option>
+                <option>Coupe et brushing</option>
+                <option>Coloration</option>
+                <option>Balayage ou mèches</option>
+                <option>Soin capillaire</option>
+                <option>Coiffure événement ou mariage</option>
+                <option>Autre / à préciser</option>
+              </select>
+            </div>
+            <div class="reservation-field reservation-field--wide">
+              <label for="reservation-availability">Vos disponibilités</label>
+              <input id="reservation-availability" name="availability" placeholder="Ex. mercredi après-midi, semaine du 12 janvier…" required>
+            </div>
+            <div class="reservation-field reservation-field--wide">
+              <label for="reservation-details">Un détail à préciser <span>(facultatif)</span></label>
+              <textarea id="reservation-details" name="details" rows="3" placeholder="Longueur des cheveux, envie, photo d’inspiration à joindre ensuite…"></textarea>
+            </div>
+          </div>
+          <p class="reservation-privacy" id="reservation-privacy-note">Ces informations restent dans votre navigateur pour préparer le message : le formulaire ne les enregistre pas et ne les envoie pas au site. Elles ne seront transmises au service choisi qu’en ouvrant votre application de messagerie. Vous pourrez relire et modifier le texte avant de l’envoyer à Stéphanie.</p>
+          <button class="button primary reservation-submit" type="submit">Préparer mon message</button>
+          <div class="reservation-message" id="reservation-message" hidden aria-live="polite">
+            <h3>Votre message est prêt</h3>
+            <pre id="reservation-message-preview"></pre>
+            <div class="reservation-message-actions">
+              <a class="button primary" id="reservation-sms-link" href="sms:+33786108335" hidden>Ouvrir les SMS</a>
+              <a class="button secondary" id="reservation-whatsapp-link" href="https://wa.me/33786108335" target="_blank" rel="noopener noreferrer" hidden>Continuer avec WhatsApp</a>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <section class="contact-section contact-section--final">
         <div>
           <p class="section-label">Contact</p>
           <h2>Réservez votre coiffure à domicile</h2>

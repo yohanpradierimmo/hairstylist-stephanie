@@ -4738,6 +4738,124 @@ body.lightbox-open {
   }
 }
 
+.reservation-form-section {
+  background:
+    radial-gradient(circle at 100% 0, rgba(212, 175, 55, 0.1), transparent 30%),
+    linear-gradient(145deg, rgba(255, 246, 247, 0.96), rgba(255, 253, 249, 0.98));
+}
+
+.reservation-form {
+  width: min(100%, 980px);
+  margin: 0 auto;
+}
+
+.reservation-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 24px;
+}
+
+.reservation-field {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+}
+
+.reservation-field--wide {
+  grid-column: 1 / -1;
+}
+
+.reservation-field label {
+  color: #59434c;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.reservation-field label span {
+  color: var(--muted);
+  font-size: 0.88em;
+  font-weight: 500;
+}
+
+.reservation-field input,
+.reservation-field select,
+.reservation-field textarea {
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 15px;
+  border: 1px solid rgba(157, 99, 123, 0.28);
+  border-radius: 12px;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.78);
+  font: inherit;
+  font-size: 1rem;
+}
+
+.reservation-field textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.reservation-field input:focus,
+.reservation-field select:focus,
+.reservation-field textarea:focus {
+  outline: 3px solid rgba(185, 60, 95, 0.18);
+  border-color: var(--berry);
+}
+
+.reservation-privacy {
+  margin: 22px 0 18px;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.reservation-message {
+  margin-top: 24px;
+  padding: clamp(18px, 3vw, 28px);
+  border: 1px solid rgba(157, 99, 123, 0.22);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.78);
+}
+
+.reservation-message h3 {
+  margin-bottom: 12px;
+  color: #503843;
+}
+
+.reservation-message pre {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  color: var(--muted);
+  font: inherit;
+}
+
+.reservation-message-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+@media (max-width: 620px) {
+  .reservation-fields {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .reservation-field--wide {
+    grid-column: auto;
+  }
+
+  .reservation-message-actions {
+    display: grid;
+  }
+
+  .reservation-message-actions .button {
+    width: 100%;
+  }
+}
+
 @media (max-width: 760px) {
   .home-page > .entry-stage {
     min-height: clamp(500px, 72svh, 640px);
