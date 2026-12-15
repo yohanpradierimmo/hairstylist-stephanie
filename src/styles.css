@@ -9062,10 +9062,10 @@ body:not(.homepage-v2) .wedding-hero-premium .entry-stats span {
 /* Finition mobile V2 — règles finales partagées par toutes les pages. */
 @media (max-width: 760px) {
   body {
-    background-color: #fffaf7;
+    background-color: #f7f0e2;
     background-image:
-      radial-gradient(ellipse at 100% 14%, rgba(245, 220, 222, 0.26), transparent 22rem),
-      linear-gradient(180deg, #fffaf7 0%, #fffdf9 56%, #fbf3ef 100%);
+      radial-gradient(ellipse at 100% 14%, rgba(221, 185, 122, 0.2), transparent 22rem),
+      linear-gradient(180deg, #faf5e9 0%, #fffdf8 52%, #f4ead7 100%);
   }
 
   .main-nav a[href*="rdv.html"] {
