@@ -5451,6 +5451,23 @@ main a.button[href*="wa.me"]:hover {
   }
 }
 
+/* Le nom sur le diaporama reprend la calligraphie du bandeau de marque. */
+.home-page .entry-content h1 {
+  font-family: var(--script);
+  font-size: clamp(3.4rem, 7.6vw, 7rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+@media (max-width: 760px) {
+  .home-page .entry-content h1 {
+    max-width: 100%;
+    font-size: clamp(3rem, 11vw, 4.2rem);
+    line-height: 1.04;
+  }
+}
+
 .contact-redesign a.contact-channel-card[href^="tel:"] {
   color: #59464a;
   background: linear-gradient(135deg, rgba(247, 237, 207, 0.62), rgba(234, 220, 178, 0.42));
