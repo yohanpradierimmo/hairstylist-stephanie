@@ -9363,6 +9363,55 @@ body:not(.homepage-v2) .wedding-hero-premium .entry-stats span {
   }
 }
 
+/* Accueil mobile : contenu posé sur le diaporama, sans panneau opaque. */
+@media (max-width: 760px) {
+  .home-page .entry-content,
+  .home-page .entry-content::before,
+  .home-page .entry-content::after {
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+  }
+
+  .home-page .entry-content::before,
+  .home-page .entry-content::after {
+    content: none !important;
+  }
+
+  .home-page .entry-content h1 {
+    color: #fffaf7;
+    text-shadow: 0 3px 16px rgba(48, 28, 36, 0.64), 0 1px 3px rgba(48, 28, 36, 0.72);
+  }
+
+  .home-page .entry-content p:not(.kicker):not(.home-slogan) {
+    color: #fffaf7;
+    text-shadow: 0 2px 12px rgba(48, 28, 36, 0.78), 0 1px 3px rgba(48, 28, 36, 0.7);
+  }
+
+  .home-page .entry-content .hero-actions .button svg {
+    display: block;
+    flex: 0 0 16px;
+    width: 16px;
+    height: 16px;
+    fill: none !important;
+    stroke: currentColor !important;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .home-page .entry-content .hero-actions .button.primary {
+    color: #fffaf7;
+  }
+
+  .home-page .entry-content .hero-actions .button.secondary {
+    color: #604750;
+    background: rgba(255, 250, 247, 0.94);
+  }
+}
+
 @media (max-width: 380px) {
   .home-page .entry-content {
     padding-inline: 4px;
