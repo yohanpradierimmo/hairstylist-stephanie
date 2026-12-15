@@ -6251,3 +6251,74 @@ body {
     animation-delay: 19.2s !important;
   }
 }
+
+/* Sur mobile, conserve le hero d’origine : diaporama en fond et voile rosé. */
+@media (max-width: 760px) {
+  .home-page > .entry-stage {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    place-items: center;
+    min-height: clamp(540px, 76svh, 720px);
+    padding: 24px 18px 70px;
+    gap: 0;
+    color: var(--cream);
+  }
+
+  .home-page > .entry-stage::after {
+    background:
+      linear-gradient(90deg, rgba(73, 42, 51, 0.64), rgba(185, 60, 95, 0.34) 52%, rgba(73, 42, 51, 0.54)),
+      radial-gradient(circle at 50% 34%, rgba(255, 201, 212, 0.34), transparent 40%);
+  }
+
+  .home-page .entry-slider {
+    position: absolute;
+    inset: 0;
+    order: 0;
+    width: auto;
+    height: auto;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .home-page .entry-content {
+    order: 0;
+    justify-items: center;
+    width: min(100%, 360px);
+    min-height: 320px;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .home-page .entry-content h1 {
+    color: var(--cream);
+    text-shadow: 0 14px 46px rgba(0, 0, 0, 0.34);
+  }
+
+  .home-page .entry-content p.home-slogan {
+    max-width: 330px;
+    margin-bottom: 16px;
+    padding: 6px 12px 10px;
+    color: var(--blush-100);
+    font-size: clamp(2rem, 11vw, 3.2rem);
+    line-height: 1;
+    text-shadow: 0 12px 34px rgba(185, 60, 95, 0.32);
+  }
+
+  .home-page .entry-content p.home-slogan::before {
+    position: absolute;
+    inset: 50% 0 auto;
+    width: auto;
+    height: 0.58em;
+    border-radius: 999px;
+    background: rgba(255, 201, 212, 0.34);
+    transform: translateY(-38%);
+    z-index: -1;
+  }
+
+  .home-page .entry-content p:not(.kicker):not(.home-slogan) {
+    max-width: 340px;
+    color: rgba(255, 253, 249, 0.9);
+    font-size: 0.98rem;
+    line-height: 1.58;
+  }
+}
