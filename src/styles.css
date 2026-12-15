@@ -5199,53 +5199,92 @@ main .page-hero-copy::after {
   }
 }
 
-/* Boutons de contact : repères visuels inspirés de chaque service. */
-main .contact-section.contact-section--final .button[href^="tel:"] {
-  color: #4d2f39;
-  border-color: rgba(212, 175, 55, 0.56);
-  background: linear-gradient(135deg, #d9b45b, #f2d89a);
-  box-shadow: 0 10px 24px rgba(212, 175, 55, 0.2);
+/* Boutons de contact : accents de marque doux et harmonisés sur tout le site. */
+main a.button[href^="tel:"] {
+  color: #59464a !important;
+  border-color: #e4d3a6 !important;
+  background: linear-gradient(135deg, #f7edcf, #eadcb2) !important;
+  box-shadow: 0 8px 20px rgba(154, 126, 62, 0.1) !important;
 }
 
-main .contact-section.contact-section--final .button[href^="sms:"] {
-  color: #603c48;
-  border-color: #e7bdc9;
-  background: linear-gradient(135deg, #fff1f4, #f3d9e1);
-  box-shadow: 0 10px 24px rgba(185, 60, 95, 0.12);
+main a.button[href^="sms:"] {
+  color: #604750 !important;
+  border-color: #ead0d9 !important;
+  background: linear-gradient(135deg, #fff3f5, #f2e0e6) !important;
+  box-shadow: 0 8px 20px rgba(153, 94, 116, 0.09) !important;
 }
 
-main .contact-section.contact-section--final .button[href*="instagram.com"] {
-  color: #fff;
-  border-color: #c13584;
-  background: linear-gradient(115deg, #833ab4 0%, #c13584 48%, #f77737 100%);
-  box-shadow: 0 10px 24px rgba(193, 53, 132, 0.18);
+main a.button[href*="instagram.com"] {
+  color: #58434f !important;
+  border-color: #ddc4d2 !important;
+  background: linear-gradient(115deg, #d8c8e0 0%, #e8c2d0 52%, #f1d2b9 100%) !important;
+  box-shadow: 0 8px 20px rgba(128, 84, 119, 0.1) !important;
 }
 
-main .contact-section.contact-section--final .button[href*="wa.me"] {
-  color: #fff;
-  border-color: #1ea952;
-  background: linear-gradient(135deg, #2ed573, #1ea952);
-  box-shadow: 0 10px 24px rgba(30, 169, 82, 0.22);
+main a.button[href*="wa.me"] {
+  color: #355342 !important;
+  border-color: #bfdec7 !important;
+  background: linear-gradient(135deg, #c8e9d1, #a9daba) !important;
+  box-shadow: 0 8px 20px rgba(64, 133, 87, 0.1) !important;
 }
 
-main .contact-section.contact-section--final .button[href*="instagram.com"]::before,
-main .contact-section.contact-section--final .button[href*="wa.me"]::before {
-  color: #fff;
-  background: rgba(255, 255, 255, 0.18);
+main a.button[href^="tel:"]::before,
+main a.button[href^="sms:"]::before,
+main a.button[href*="instagram.com"]::before,
+main a.button[href*="wa.me"]::before {
+  color: inherit;
+  background: rgba(255, 255, 255, 0.54);
   box-shadow: none;
 }
 
-main .contact-section.contact-section--final .button[href^="tel:"]::before,
-main .contact-section.contact-section--final .button[href^="sms:"]::before {
-  color: #603c48;
+main a.button[href^="tel:"]:hover,
+main a.button[href^="sms:"]:hover,
+main a.button[href*="instagram.com"]:hover,
+main a.button[href*="wa.me"]:hover {
+  filter: saturate(0.9) brightness(1.02);
+}
+
+.contact-redesign a.contact-channel-card[href^="tel:"] {
+  color: #59464a;
+  background: linear-gradient(135deg, rgba(247, 237, 207, 0.62), rgba(234, 220, 178, 0.42));
+}
+
+.contact-redesign a.contact-channel-card[href^="sms:"] {
+  color: #604750;
+  background: linear-gradient(135deg, rgba(255, 243, 245, 0.76), rgba(242, 224, 230, 0.52));
+}
+
+.contact-redesign a.contact-channel-card[href*="instagram.com"] {
+  color: #58434f;
+  background: linear-gradient(115deg, rgba(216, 200, 224, 0.62), rgba(232, 194, 208, 0.5), rgba(241, 210, 185, 0.42));
+}
+
+.contact-redesign a.contact-channel-card[href*="wa.me"] {
+  color: #355342;
+  background: linear-gradient(135deg, rgba(200, 233, 209, 0.7), rgba(169, 218, 186, 0.5));
+}
+
+.floating-contact--desktop {
+  color: #355342;
+  border: 1px solid rgba(99, 161, 119, 0.24);
+  background: linear-gradient(135deg, #c8e9d1, #a9daba);
+  box-shadow: 0 10px 26px rgba(64, 133, 87, 0.16);
+}
+
+.floating-contact--desktop::before {
+  color: #355342;
+  background: rgba(255, 255, 255, 0.54);
+}
+
+.floating-contact--mobile {
+  color: #604750;
+  border-color: #ead0d9;
+  background: linear-gradient(135deg, #fff3f5, #f2e0e6);
+  box-shadow: 0 10px 26px rgba(153, 94, 116, 0.12);
+  backdrop-filter: none;
+}
+
+.floating-contact--mobile::before {
+  color: #604750;
   background: rgba(255, 255, 255, 0.58);
-  box-shadow: none;
-}
-
-main .contact-section.contact-section--final .button[href^="tel:"]:hover,
-main .contact-section.contact-section--final .button[href^="sms:"]:hover,
-main .contact-section.contact-section--final .button[href*="instagram.com"]:hover,
-main .contact-section.contact-section--final .button[href*="wa.me"]:hover {
-  filter: brightness(1.06);
-  box-shadow: 0 14px 28px rgba(76, 55, 64, 0.18);
 }
