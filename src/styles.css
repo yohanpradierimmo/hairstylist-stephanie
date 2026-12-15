@@ -6223,3 +6223,31 @@ body {
     font-size: clamp(2rem, 9vw, 2.8rem);
   }
 }
+
+/* Le diaporama d’accueil reste animé sur smartphone, même si le système
+   demande de réduire les animations. Les autres mouvements restent réduits. */
+@media (max-width: 760px) {
+  .home-page .entry-slider img {
+    animation-name: entryFade !important;
+    animation-duration: 24s !important;
+    animation-iteration-count: infinite !important;
+    animation-timing-function: ease-in-out !important;
+    animation-play-state: running !important;
+  }
+
+  .home-page .entry-slider img:nth-child(2) {
+    animation-delay: 4.8s !important;
+  }
+
+  .home-page .entry-slider img:nth-child(3) {
+    animation-delay: 9.6s !important;
+  }
+
+  .home-page .entry-slider img:nth-child(4) {
+    animation-delay: 14.4s !important;
+  }
+
+  .home-page .entry-slider img:nth-child(5) {
+    animation-delay: 19.2s !important;
+  }
+}
