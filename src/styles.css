@@ -6258,8 +6258,8 @@ body {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     place-items: center;
-    min-height: clamp(540px, 76svh, 720px);
-    padding: 24px 18px 70px;
+    min-height: clamp(500px, 72svh, 660px);
+    padding: 18px 16px 48px;
     gap: 0;
     color: var(--cream);
   }
@@ -6283,27 +6283,31 @@ body {
   .home-page .entry-content {
     order: 0;
     justify-items: center;
-    width: min(100%, 360px);
-    min-height: 320px;
+    width: min(100%, 340px);
+    min-height: 0;
     margin-inline: auto;
     text-align: center;
   }
 
   .home-page .entry-content h1 {
+    max-width: 100%;
+    margin-bottom: 6px;
     color: var(--cream);
+    font-size: clamp(2.4rem, 9.5vw, 3.4rem);
+    line-height: 1;
     text-shadow: 0 14px 46px rgba(0, 0, 0, 0.34);
   }
 
   .home-page .entry-content p.home-slogan {
     width: fit-content;
     max-width: 100%;
-    margin-bottom: 16px;
-    padding: 8px 16px 10px;
+    margin-bottom: 10px;
+    padding: 6px 12px 8px;
     border: 1px solid rgba(255, 253, 249, 0.72);
     border-radius: 999px;
     background: rgba(185, 60, 95, 0.48);
     color: var(--cream);
-    font-size: clamp(1.05rem, 5.2vw, 1.4rem);
+    font-size: clamp(1rem, 5vw, 1.25rem);
     line-height: 1.15;
     text-shadow: 0 2px 12px rgba(73, 42, 51, 0.22);
   }
@@ -6313,9 +6317,24 @@ body {
   }
 
   .home-page .entry-content p:not(.kicker):not(.home-slogan) {
-    max-width: 340px;
+    max-width: 320px;
+    margin-bottom: 6px;
     color: rgba(255, 253, 249, 0.9);
-    font-size: 0.98rem;
-    line-height: 1.58;
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+
+  .home-page .entry-content .hero-actions {
+    justify-content: center;
+    width: 100%;
+    gap: 9px;
+    margin-top: 10px;
+  }
+
+  .home-page .entry-content .hero-actions .button {
+    width: min(100%, 310px);
+    min-height: 44px;
+    padding-inline: 14px;
+    font-size: 0.78rem;
   }
 }
